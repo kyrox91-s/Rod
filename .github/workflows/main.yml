@@ -14,7 +14,7 @@ jobs:
 
     defaults:
       run:
-        working-directory: KyzryFishingRod-Source
+        working-directory: KyzryFishingRod-Source-corrige/KyzryFishingRod-Source-fixed
 
     steps:
       - name: Checkout repository
@@ -26,7 +26,7 @@ jobs:
           distribution: temurin
           java-version: '25'
           cache: maven
-          cache-dependency-path: KyzryFishingRod-Source/pom.xml
+          cache-dependency-path: KyzryFishingRod-Source-corrige/KyzryFishingRod-Source-fixed/pom.xml
 
       - name: Build plugin
         run: mvn -B clean package
@@ -35,6 +35,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: KyzryFishingRod
-          path: KyzryFishingRod-Source/target/*.jar
+          path: KyzryFishingRod-Source-corrige/KyzryFishingRod-Source-fixed/target/*.jar
           if-no-files-found: error
-
