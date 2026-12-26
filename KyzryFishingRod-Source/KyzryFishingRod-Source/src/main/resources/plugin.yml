@@ -1,0 +1,6 @@
+name: MultiRodTrigger
+version: '2.0.1-rebuilt'
+main: me.rtx4090.multiRodTrigger.MultiRodTrigger
+api-version: '1.21'
+authors: [RTX4090, Kyzry]
+description: Reimplementation of MultiRodTrigger using per-rod persistent data.
