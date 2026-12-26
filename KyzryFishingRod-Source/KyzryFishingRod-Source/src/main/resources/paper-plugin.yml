@@ -1,6 +1,0 @@
-name: KyzryFishingRod
-version: '2.0.1'
-main: fr.kyzry.fishingrod.KyzryFishingRod
-api-version: '1.21'
-authors: [Kyzry]
-description: Reimplementation of MultiRodTrigger's per-fishing-rod trigger behavior.
